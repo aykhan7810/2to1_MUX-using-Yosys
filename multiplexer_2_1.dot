@@ -1,0 +1,16 @@
+digraph "multiplexer_2_1" {
+label="multiplexer_2_1";
+rankdir="LR";
+remincross=true;
+n2 [ shape=octagon, label="y", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="s", color="black", fontcolor="black"];
+n4 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n5 [ shape=octagon, label="a", color="black", fontcolor="black"];
+c10 [ shape=record, label="{{<p6> A|<p7> B|<p8> S}|$1\n$mux|{<p9> Y}}",  ];
+x0 [shape=point, ];
+c10:p9:e -> x0:w [color="black", fontcolor="black", label=""];
+x0:e -> n2:w [color="black", fontcolor="black", label=""];
+n3:e -> c10:p8:w [color="black", fontcolor="black", label=""];
+n4:e -> c10:p7:w [color="black", fontcolor="black", label=""];
+n5:e -> c10:p6:w [color="black", fontcolor="black", label=""];
+}

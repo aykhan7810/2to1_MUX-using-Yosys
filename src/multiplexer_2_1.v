@@ -1,0 +1,9 @@
+module multiplexer_2_1(
+		       input  a,
+		       input  b,
+		       input  s,
+		       output y);
+   assign y = s?b:a;
+endmodule // multiplexer_2_1
+
+  
